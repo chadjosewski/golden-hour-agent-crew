@@ -93,7 +93,7 @@ does not support Python 3.14) and installs the exact locked dependency set.
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/cjosewski/golden-hour-agent-crew.git
+git clone https://github.com/chadjosewski/golden-hour-agent-crew.git
 cd golden-hour-agent-crew
 uv sync
 $env:ANTHROPIC_API_KEY = "sk-ant-your-key"
